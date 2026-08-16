@@ -8,7 +8,7 @@ function Navbar()
   
 <section className="navbar">
 
-<h2>Logo</h2>
+<h2>The Training Institute</h2>
 
  <nav>
 
