@@ -1,0 +1,35 @@
+/* -----
+   COURSE STATUS
+----- */
+
+.status-available,
+.status-coming-soon {
+  display: inline-block;
+
+  margin: 0;
+
+  padding: 6px 12px;
+
+  border-radius: 999px;
+
+  font-size: 0.8rem;
+  font-weight: 600;
+
+  line-height: 1;
+}
+
+
+/* Available */
+
+.status-available {
+  background: #dcfce7;
+  color: #166534;
+}
+
+
+/* Coming Soon */
+
+.status-coming-soon {
+  background: #fef3c7;
+  color: #92400e;
+}

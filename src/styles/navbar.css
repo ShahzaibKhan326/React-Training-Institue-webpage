@@ -1,0 +1,138 @@
+/* -----
+   NAVBAR
+----- */
+
+.navbar {
+  min-height: 70px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 0 40px;
+
+  background: white;
+
+  border-bottom: 1px solid #e5e7eb;
+
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+
+/* -----
+   LOGO
+----- */
+
+.navbar h2 {
+  margin: 0;
+
+  font-size: 1.5rem;
+  font-weight: 800;
+
+  color: #111827;
+}
+
+
+/* -----
+   NAVIGATION
+----- */
+
+.navbar nav {
+  display: flex;
+  align-items: center;
+
+  gap: 28px;
+}
+
+
+/* -----
+   NAV LINKS
+----- */
+
+.navbar nav a {
+  position: relative;
+
+  padding: 8px 0;
+
+  color: #4b5563;
+
+  text-decoration: none;
+
+  font-size: 0.95rem;
+  font-weight: 500;
+
+  transition:
+    color 0.2s ease;
+}
+
+.navbar nav a:hover {
+  color: royalblue;
+}
+
+
+/* -----
+   ACTIVE LINK
+----- */
+
+.navbar nav a.active {
+  color: royalblue;
+  font-weight: 600;
+}
+
+.navbar nav a.active::after {
+  content: "";
+
+  position: absolute;
+
+  left: 0;
+  right: 0;
+  bottom: 0;
+
+  height: 2px;
+
+  background: royalblue;
+
+  border-radius: 2px;
+}
+
+
+/* 
+   RESPONSIVE
+ */
+
+@media (max-width: 768px) {
+
+  .navbar {
+    padding: 0 20px;
+  }
+
+  .navbar nav {
+    gap: 16px;
+  }
+
+  .navbar nav a {
+    font-size: 0.9rem;
+  }
+
+}
+
+@media (max-width: 600px) {
+
+  .navbar {
+    flex-direction: column;
+
+    gap: 12px;
+
+    padding: 16px 20px;
+  }
+
+  .navbar nav {
+    flex-wrap: wrap;
+    justify-content: center;
+
+    gap: 14px 20px;
+  }
+
+}

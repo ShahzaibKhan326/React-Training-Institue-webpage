@@ -1,0 +1,96 @@
+/* -----
+   NOT FOUND PAGE
+----- */
+
+.not-found {
+  min-height: 70vh;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 80px 24px;
+
+  text-align: center;
+
+  background: #f8fafc;
+}
+
+
+/* -----
+   CONTENT
+----- */
+
+.not-found-content {
+  max-width: 600px;
+}
+
+.error-code {
+  margin: 0 0 10px;
+
+  color: royalblue;
+
+  font-size: clamp(5rem, 15vw, 9rem);
+  line-height: 0.9;
+  font-weight: 900;
+}
+
+.not-found h1 {
+  margin: 0 0 16px;
+
+  font-size: clamp(2rem, 5vw, 3rem);
+}
+
+.not-found-content > p:not(.error-code) {
+  margin: 0 auto 30px;
+
+  color: #666;
+
+  line-height: 1.7;
+}
+
+
+/* -----
+   BUTTON
+----- */
+
+.not-found button {
+  padding: 13px 22px;
+
+  border: none;
+  border-radius: 8px;
+
+  background: royalblue;
+  color: white;
+
+  font-size: 0.95rem;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition:
+    background-color 0.2s ease,
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.not-found button:hover {
+  background: blue;
+
+  transform: translateY(-2px);
+
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+}
+
+
+/* -----
+   RESPONSIVE
+----- */
+
+@media (max-width: 600px) {
+
+  .not-found {
+    padding: 60px 20px;
+  }
+
+}
